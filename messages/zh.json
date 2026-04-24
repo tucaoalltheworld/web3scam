@@ -1,0 +1,20 @@
+{
+  "nav": {
+    "home": "首页",
+    "reports": "分析报告",
+    "submit": "提交项目",
+    "about": "关于我们",
+    "login": "登录",
+    "signup": "注册",
+    "mySubmissions": "我的提交",
+    "logout": "登出",
+    "admin": "管理"
+  },
+  "home": {
+    "tagline": "AI 驱动的加密诈骗检测",
+    "heroTitle": "在 Web3 骗局掏空你的钱包之前揭穿它们",
+    "heroSub": "提交任何区块链项目。AI 调查团队、合约、红色警报，几秒内告诉你是否安全或陷阱。",
+    "ctaSubmit": "提交项目",
+    "ctaBrowse": "浏览报告"
+  }
+}

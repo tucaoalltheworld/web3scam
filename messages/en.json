@@ -1,0 +1,20 @@
+{
+  "nav": {
+    "home": "Home",
+    "reports": "Reports",
+    "submit": "Submit Project",
+    "about": "About",
+    "login": "Login",
+    "signup": "Sign Up",
+    "mySubmissions": "My Submissions",
+    "logout": "Logout",
+    "admin": "Admin"
+  },
+  "home": {
+    "tagline": "AI-powered crypto scam detection",
+    "heroTitle": "Unmask Web3 Scams Before They Drain Your Wallet",
+    "heroSub": "Submit any blockchain project. Our AI investigates the team, contracts, red flags, and tells you in seconds whether it's safe or a trap.",
+    "ctaSubmit": "Submit a Project",
+    "ctaBrowse": "Browse Reports"
+  }
+}

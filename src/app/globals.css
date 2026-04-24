@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+@theme {
+  /* Web3Scam color palette — cyberpunk alert */
+  --color-bg-primary: #0A0A0F;
+  --color-bg-secondary: #13131A;
+  --color-bg-surface: #1C1C24;
+  --color-border-default: #2A2A35;
+  --color-foreground: #F0F0F5;
+  --color-secondary: #9A9AA8;
+  --color-muted: #5C5C6B;
+
+  /* Alert colors */
+  --color-danger: #FF1744;
+  --color-safe: #00FF88;
+  --color-warning: #FFB800;
+  --color-info: #00D4FF;
+  --color-critical: #8B00FF;
+
+  /* Shadows & glows */
+  --shadow-glow-danger: 0 0 30px rgba(255, 23, 68, 0.4);
+  --shadow-glow-safe: 0 0 30px rgba(0, 255, 136, 0.4);
+  --shadow-glow-warning: 0 0 30px rgba(255, 184, 0, 0.4);
+
+  --color-error: #FF1744;
+
+  --font-display: Orbitron, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  --font-body: "Space Grotesk", system-ui, sans-serif;
+}
+
+@layer base {
+  html, body {
+    background: var(--color-bg-primary);
+    color: var(--color-foreground);
+    font-family: var(--font-body);
+  }
+
+  body {
+    background-image:
+      radial-gradient(at 20% 20%, rgba(255, 23, 68, 0.05) 0, transparent 50%),
+      radial-gradient(at 80% 0%, rgba(0, 212, 255, 0.03) 0, transparent 50%),
+      radial-gradient(at 0% 100%, rgba(139, 0, 255, 0.04) 0, transparent 50%);
+    min-height: 100vh;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-danger);
+    outline-offset: 2px;
+  }
+}
+
+/* Custom utility classes */
+@utility text-danger {
+  color: var(--color-danger);
+}
+@utility text-safe {
+  color: var(--color-safe);
+}
+@utility text-warning {
+  color: var(--color-warning);
+}
+@utility text-info {
+  color: var(--color-info);
+}
+@utility text-critical {
+  color: var(--color-critical);
+}
+@utility bg-danger {
+  background-color: var(--color-danger);
+}
+@utility bg-safe {
+  background-color: var(--color-safe);
+}
+@utility bg-warning {
+  background-color: var(--color-warning);
+}
+@utility border-danger {
+  border-color: var(--color-danger);
+}
+@utility border-safe {
+  border-color: var(--color-safe);
+}
+@utility border-warning {
+  border-color: var(--color-warning);
+}
+@utility text-foreground {
+  color: var(--color-foreground);
+}
+@utility text-secondary {
+  color: var(--color-secondary);
+}
+@utility text-muted {
+  color: var(--color-muted);
+}
+
+/* Scanline animation */
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+.scanline {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--color-danger), transparent);
+  opacity: 0.4;
+  animation: scanline 8s linear infinite;
+  pointer-events: none;
+}
+
+/* Glitch effect */
+@keyframes glitch {
+  0%, 100% { transform: translate(0); }
+  20% { transform: translate(-2px, 2px); }
+  40% { transform: translate(-2px, -2px); }
+  60% { transform: translate(2px, 2px); }
+  80% { transform: translate(2px, -2px); }
+}
+.glitch {
+  animation: glitch 0.3s infinite;
+}
+
+/* Pulse for danger */
+@keyframes pulse-danger {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 23, 68, 0.5); }
+  50% { box-shadow: 0 0 0 10px rgba(255, 23, 68, 0); }
+}
+.pulse-danger { animation: pulse-danger 2s infinite; }
+
+/* Grid pattern bg */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(255, 23, 68, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 23, 68, 0.03) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
